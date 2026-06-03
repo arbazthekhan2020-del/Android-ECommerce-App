@@ -9,8 +9,6 @@ A simple e-commerce application built using Kotlin and RecyclerView.
 - RecyclerView implementation
 - Custom Adapter and ViewHolder
 - Intent-based navigation
-- Wishlist UI
-- Cart UI
 
 ## Tech Stack
 
